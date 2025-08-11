@@ -1,3 +1,22 @@
+## Build
+
+```bash
+make build-server
+make build-client
+```
+
+## Executar o projeto
+
+```bash
+make run-server
+make run-client
+```
+
+
+
+
+
+##  Tarefa
 Olá dev, tudo bem?
  
 Neste desafio vamos aplicar o que aprendemos sobre webserver http, contextos,
